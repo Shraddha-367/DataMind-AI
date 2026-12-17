@@ -1,0 +1,23 @@
+DATAMIND AI - SAMPLE DATA GOVERNANCE POLICY
+
+All business data must be validated before
+downstream financial analysis.
+
+Mandatory data quality checks include
+completeness, validity, non-empty tables
+and referential integrity.
+
+Potential duplicate records and statistical
+outliers must be reviewed before exclusion.
+
+Records must not be automatically deleted
+without appropriate approval.
+
+Business reports must clearly distinguish
+verified facts from assumptions.
+
+Analysts must document data limitations
+and identify the sources used in reports.
+
+A failed critical data quality check must
+block automated downstream analytics.
