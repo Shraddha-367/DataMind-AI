@@ -1,33 +1,78 @@
 from typing import TypedDict
 
-# Define the structure of the agent's state using TypedDict for type checking and clarity.
-# basically isme konsa agent konsa work kr rha uski information store krne k liye TypedDict ka use kiya gya h.
+
 class AgentState(TypedDict, total=False):
 
-    # Original user input
+    # ==========================================
+    # USER INPUT
+    # ==========================================
+
     question: str
 
-    # Supervisor decision
+    # ==========================================
+    # SUPERVISOR AGENT
+    # ==========================================
+
     route: str
     routing_reason: str
 
-    # SQL Agent results
+    # ==========================================
+    # SQL AGENT
+    # ==========================================
+
     sql_result: str
     database_evidence: list[dict]
 
-    # Data Quality Agent results
+    # ==========================================
+    # DATA QUALITY AGENT
+    # ==========================================
+
     quality_report: dict
     quality_status: str
     quality_summary: str
 
-    # Analytics Agent results
+    # ==========================================
+    # ANALYTICS AGENT
+    # ==========================================
+
     analytics_result: str
 
-    # Execution tracking
+    # ==========================================
+    # RESEARCH AGENT
+    # ==========================================
+
+    research_result: str
+    research_evidence: list[dict]
+
+    # ==========================================
+    # FORECASTING AGENT
+    # ==========================================
+
+    forecasting_result: str
+    forecasting_evidence: list[dict]
+
+    # ==========================================
+    # VISUALIZATION AGENT
+    # ==========================================
+
+    visualization_result: str
+    visualization_evidence: list[dict]
+    chart_paths: list[str]
+
+    # ==========================================
+    # EXECUTION TRACKING
+    # ==========================================
+
     execution_path: list[str]
 
-    # Error handling
+    # ==========================================
+    # ERROR HANDLING
+    # ==========================================
+
     error: str
 
-    # Final response
+    # ==========================================
+    # FINAL RESPONSE
+    # ==========================================
+
     final_answer: str
